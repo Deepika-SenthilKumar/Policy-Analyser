@@ -1,0 +1,10 @@
+# Ignore the virtual environment folders
+PARLIAMENTBILL/
+Scripts/
+Include/
+Lib/
+.venv/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
